@@ -1,4 +1,4 @@
-app = "my-cicd-backend"
+app = "toshiba-satellite-patient-frog-2616"
 kill_signal = "SIGINT"
 kill_timeout = 5
 primary_region = "sin"
